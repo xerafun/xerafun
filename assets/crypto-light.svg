@@ -12,13 +12,13 @@
 
       <!-- Price -->
       <text x="14" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#18181b">
-        $44,577
+        $46,925
       </text>
 
       <!-- 24h Change badge -->
-      <rect x="14" y="62" width="70" height="18" rx="9" fill="#dc262618"/>
-      <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#dc2626" text-anchor="middle">
-        &#x2198; 0.91%
+      <rect x="14" y="62" width="70" height="18" rx="9" fill="#16a34a18"/>
+      <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#16a34a" text-anchor="middle">
+        &#x2197; +5.33%
       </text>
     </g>
 
@@ -34,13 +34,13 @@
 
       <!-- Price -->
       <text x="14" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#18181b">
-        $1,424.49
+        $1,556.04
       </text>
 
       <!-- 24h Change badge -->
       <rect x="14" y="62" width="70" height="18" rx="9" fill="#16a34a18"/>
       <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#16a34a" text-anchor="middle">
-        &#x2197; +2.06%
+        &#x2197; +9.27%
       </text>
     </g>
 
@@ -56,13 +56,13 @@
 
       <!-- Price -->
       <text x="14" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#18181b">
-        $55.43
+        $59.66
       </text>
 
       <!-- 24h Change badge -->
-      <rect x="14" y="62" width="70" height="18" rx="9" fill="#dc262618"/>
-      <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#dc2626" text-anchor="middle">
-        &#x2198; 0.09%
+      <rect x="14" y="62" width="70" height="18" rx="9" fill="#16a34a18"/>
+      <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#16a34a" text-anchor="middle">
+        &#x2197; +7.63%
       </text>
     </g>
 
@@ -78,13 +78,13 @@
 
       <!-- Price -->
       <text x="14" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#18181b">
-        $432.11
+        $452.19
       </text>
 
       <!-- 24h Change badge -->
-      <rect x="14" y="62" width="70" height="18" rx="9" fill="#dc262618"/>
-      <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#dc2626" text-anchor="middle">
-        &#x2198; 0.35%
+      <rect x="14" y="62" width="70" height="18" rx="9" fill="#16a34a18"/>
+      <text x="49" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#16a34a" text-anchor="middle">
+        &#x2197; +4.59%
       </text>
     </g>
 </svg>
